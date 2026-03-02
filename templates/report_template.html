@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vulnerability Scan Report</title>
+    <style>
+        body {font-family: Arial; margin: 20px;}
+        h1 {color: #333;}
+        .vuln {color: red;}
+        .safe {color: green;}
+    </style>
+</head>
+<body>
+    <h1>Scan Report for {{url}}</h1>
+
+    <h2>Open Ports</h2>
+    <p>{{ports}}</p>
+
+    <h2>Missing Security Headers</h2>
+    <p>{{headers}}</p>
+
+    <h2>Insecure Cookies</h2>
+    <p>{{cookies}}</p>
+
+    <h2>OWASP Checks</h2>
+    <p>{{owasp}}</p>
+    
+</body>
+</html>
